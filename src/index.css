@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-gradient: radial-gradient(1200px 400px at 20% 10%, rgba(32,64,128,0.6) 0%, rgba(17,24,39,0.9) 40%, rgba(2,6,23,1) 100%),
+                  linear-gradient(135deg, #0f172a 0%, #0b1b37 50%, #0f172a 100%);
+  --card-bg: rgba(12, 18, 28, 0.65);
+  --card-border: rgba(56, 189, 248, 0.15);
+  --text-primary: #e5e7eb;
+  --text-muted: #94a3b8;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+}
+
+.app-bg {
+  min-height: 100vh;
+  background: var(--bg-gradient);
+}
+
+.card-elevated {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(8, 145, 178, 0.15);
+  backdrop-filter: blur(6px);
+}
+
+.divider-soft {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(34,211,238,0) 0%, rgba(34,211,238,0.2) 50%, rgba(34,211,238,0) 100%);
+}
